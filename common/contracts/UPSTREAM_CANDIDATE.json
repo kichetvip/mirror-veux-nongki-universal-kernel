@@ -4,10 +4,10 @@
   "component_gate": false,
   "components": {
     "nomount": {
-      "ahead": 481,
+      "ahead": 570,
       "base": "b8d268353b4e7ecc53c67d1816a626b7d6579201",
       "changed": true,
-      "commit": "6849f00a342b80338fb4398765f75f014dbcd557",
+      "commit": "950d2ca6193d26fcd460e39397c31758e04d06ae",
       "compatibility_errors": [],
       "component_gate": true,
       "current_commit": "c5fad9d8f97c5a207f7342fd91789449915ea047",
@@ -16,14 +16,14 @@
       "historical_base_is_ancestor": true,
       "ref": "refs/heads/master",
       "review_reasons": [
-        "NoMount declared version changed: 20 -> 23"
+        "NoMount declared version changed: 20 -> 24"
       ],
       "review_required": true,
       "reviewed_interface": true,
       "snapshot_complete": true,
       "snapshot_missing": [],
       "url": "https://github.com/maxsteeel/nomount.git",
-      "version": "23",
+      "version": "24",
       "version_kind": "base-version-dynamic-commit-count"
     },
     "resukisu": {
@@ -51,10 +51,10 @@
       "version": "35309"
     },
     "susfs": {
-      "ahead": 47,
+      "ahead": 48,
       "base": "04a9d713106191ba98be680bd7ad9547ab1de964",
       "changed": true,
-      "commit": "bb2250359bcc27908f7e09e0d4968aebe11c1a0d",
+      "commit": "8a27905a91c279c853b843da93a29bc068829ade",
       "compatibility_errors": [],
       "component_gate": true,
       "current_commit": "5326e21a7eb232f9e21debdd5164e99bee3d1e2f",
@@ -150,11 +150,11 @@
   },
   "note": "PASS means source/integration gates accept the candidate. REVIEW_REQUIRED means a declared interface/version generation changed and must be explicitly reviewed before a manual build is allowed. No status proves that the kernel compiles; only a manually started compile can prove that.",
   "package_performed": false,
-  "repository_sha": "eac7ace3fe728e4a71e78b3a60cdefe2c8f078c3",
+  "repository_sha": "5205fdf480e902992a1f825dd5941969b78b8e19",
   "review_reasons": [
     "resukisu: ReSukiSU UAPI changed: 5 -> 6",
     "susfs: SUSFS declared version changed: 2.3.0 -> 2.4.0",
-    "nomount: NoMount declared version changed: 20 -> 23"
+    "nomount: NoMount declared version changed: 20 -> 24"
   ],
   "review_required": true,
   "schema": 1,

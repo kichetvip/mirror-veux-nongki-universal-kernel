@@ -4,10 +4,10 @@
   "component_gate": false,
   "components": {
     "nomount": {
-      "ahead": 570,
+      "ahead": 575,
       "base": "b8d268353b4e7ecc53c67d1816a626b7d6579201",
       "changed": true,
-      "commit": "950d2ca6193d26fcd460e39397c31758e04d06ae",
+      "commit": "cd1cc931bafe07aafa42a5836fcaef0175a9d05a",
       "compatibility_errors": [],
       "component_gate": true,
       "current_commit": "c5fad9d8f97c5a207f7342fd91789449915ea047",
@@ -27,24 +27,28 @@
       "version_kind": "base-version-dynamic-commit-count"
     },
     "resukisu": {
-      "ahead": 167,
+      "ahead": 178,
       "base": "9be0f347f38e790c846915bd5f9c24b337f85c4e",
       "changed": true,
-      "commit": "07ca95c7633ef9eacdad4690c25487610b5720ef",
-      "compatibility_errors": [
-        "command failed rc=128: git -C /home/runner/work/_temp/veux-upstream-candidate-bundle/resukisu describe --tags --abbrev=0 07ca95c7633ef9eacdad4690c25487610b5720ef\nfatal: No names found, cannot describe anything.\n"
-      ],
+      "commit": "fa2d5e6d9b12ad1afea5e3c36463aca3ef6b42cd",
+      "compatibility_errors": [],
       "component_gate": false,
       "current_commit": "8770c7e324a22895703c4916b8a16520e0b81c79",
       "fast_forward_from_current": true,
       "historical_base_is_ancestor": true,
+      "local_version": 4648,
       "ref": "refs/heads/main",
-      "review_reasons": [],
-      "review_required": false,
+      "review_reasons": [
+        "ReSukiSU UAPI changed: 5 -> 7"
+      ],
+      "review_required": true,
       "reviewed_interface": false,
       "snapshot_complete": true,
       "snapshot_missing": [],
-      "url": "https://github.com/ReSukiSU/ReSukiSU.git"
+      "tag": "v1.0.0",
+      "uapi": 7,
+      "url": "https://github.com/ReSukiSU/ReSukiSU.git",
+      "version": "35348"
     },
     "susfs": {
       "ahead": 49,
@@ -146,8 +150,9 @@
   },
   "note": "PASS means source/integration gates accept the candidate. REVIEW_REQUIRED means a declared interface/version generation changed and must be explicitly reviewed before a manual build is allowed. No status proves that the kernel compiles; only a manually started compile can prove that.",
   "package_performed": false,
-  "repository_sha": "c9c949a3edb04a105c52cfa993a1d359b20dd42a",
+  "repository_sha": "c3e85cce394d96aaef464fe8a83f1737a27355b1",
   "review_reasons": [
+    "resukisu: ReSukiSU UAPI changed: 5 -> 7",
     "susfs: SUSFS declared version changed: 2.3.0 -> 2.4.0",
     "nomount: NoMount declared version changed: 20 -> 24"
   ],

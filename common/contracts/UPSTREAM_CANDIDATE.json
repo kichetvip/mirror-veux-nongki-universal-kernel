@@ -150,7 +150,7 @@
   },
   "note": "PASS means source/integration gates accept the candidate. REVIEW_REQUIRED means a declared interface/version generation changed and must be explicitly reviewed before a manual build is allowed. No status proves that the kernel compiles; only a manually started compile can prove that.",
   "package_performed": false,
-  "repository_sha": "a20a196f5246850675cc04092719e0463d7df8c7",
+  "repository_sha": "ed182a0e5750c1e9abb895e3a0c6aa24a3a4a626",
   "review_reasons": [
     "resukisu: ReSukiSU UAPI changed: 5 -> 7",
     "susfs: SUSFS declared version changed: 2.3.0 -> 2.4.0",
